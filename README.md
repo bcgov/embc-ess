@@ -1,7 +1,7 @@
-# embc-ess (archived)
+# embc-ess (retired)
 
-This is the **old ERA (Emergency Response Assistance) repository**. It is no longer maintained.
+This repository held the first Emergency Support Services (ESS) system. It is retired and archived, and nothing runs from it.
 
-- The **new repository** lives in the [`bcgov-c`](https://github.com/bcgov-c) GitHub organization.
-- A similar, more recent decommissioned repo for reference: [bcgov/Decommissioned-emcr-ess-mod](https://github.com/bcgov/Decommissioned-emcr-ess-mod).
-- Note: this repo (`bcgov/embc-ess`) is **older** than `bcgov/Decommissioned-emcr-ess-mod`.
+Evacuee Registration and Assistance (ERA), which replaced it, is now built from [bcgov-c/EMCR-ESS-PORTAL](https://github.com/bcgov-c/EMCR-ESS-PORTAL). The repository that came between them, [bcgov/Decommissioned-emcr-ess-mod](https://github.com/bcgov/Decommissioned-emcr-ess-mod), is archived too.
+
+The code that was here stays in this repository's Git history.
